@@ -38,4 +38,4 @@ I'm building a portfolio of hands-on projects to deepen my technical skills:
 
 ### 🎯 My Goal
 
-To continue growing professionally in Data Analytics and Business Intelligence, combining my experience in business operations and employee experience with technical skills to solve real-world problems
+To grow in Data Analytics and Business Intelligence by combining my business and people-analytics experience with strong technical skills, helping organizations understand their people, customers, and operations through data.
