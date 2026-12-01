@@ -1,6 +1,6 @@
 ## Hi, I'm José Luis! 👋
 
-I'm a data analyst with a background in hospitality and employee experience. I turn complex data into clear insights, automate repetitive workflows, and build BI solutions that support better decisions
+I'm a data analyst with experience in hospitality and employee experience. I help organizations make sense of their data by building BI solutions, automating manual workflows, and turning information into clear, actionable insights.
 
 
 ### 💼 What I've Done
