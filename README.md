@@ -5,7 +5,7 @@ I'm a data analyst with experience in hospitality and employee experience. I hel
 
 ### 💼 What I've Done
 
-- **People Analytics:** Delivered employee engagement and experience analytics for 14K+ employees across six countries (Mexico, Jamaica, Dominican Republic, United States, Italy, and the Maldives)
+- **People Analytics:** Led employee engagement and experience analytics for 14K+ employees across six countries (Mexico, Jamaica, Dominican Republic, United States, Italy, and the Maldives)
 
 - **Business Intelligence:** Built dashboards and data models with Power BI, Excel, Power Query, and Qualtrics to guide business decisions
 
