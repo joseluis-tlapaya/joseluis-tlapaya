@@ -7,7 +7,7 @@ I'm a data analyst with experience in hospitality and employee experience. I hel
 
 - **People Analytics:** Led employee engagement and experience analytics for 14K+ employees across six countries (Mexico, Jamaica, Dominican Republic, United States, Italy, and the Maldives)
 
-- **Business Intelligence:** Built dashboards and data models with Power BI, Excel, Power Query, and Qualtrics to guide business decisions
+- **Business Intelligence:** Designed dashboards and data models in Power BI, Excel, Power Query, and Qualtrics to support decision-making
 
 - **Automation:** Streamlined data preparation and repetitive processes with Power Query and Power Automate
 
