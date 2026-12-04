@@ -9,7 +9,7 @@ I'm a data analyst with experience in hospitality and employee experience. I hel
 
 - **Business Intelligence:** Designed dashboards and data models in Power BI, Excel, Power Query, and Qualtrics to support decision-making
 
-- **Automation:** Streamlined data preparation and repetitive processes with Power Query and Power Automate
+- **Automation:** Reduced manual work by automating data preparation and recurring processes with Power Query and Power Automate
 
 - **Python & NLP:** Analyzed hospitality guest feedback with Python, Pandas, and spaCy to surface actionable themes
 
