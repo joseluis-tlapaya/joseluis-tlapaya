@@ -11,7 +11,7 @@ I'm a data analyst with experience in hospitality and employee experience. I hel
 
 - **Automation:** Reduced manual work by automating data preparation and recurring processes with Power Query and Power Automate
 
-- **Python & NLP:** Analyzed hospitality guest feedback with Python, Pandas, and spaCy to surface actionable themes
+- **Python & NLP:** Processed and analyzed guest feedback with Python, Pandas, and spaCy to identify key themes
 
 
 ### 🛠️ Tech Stack
