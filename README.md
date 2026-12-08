@@ -25,7 +25,7 @@ I'm a data analyst with experience in hospitality and employee experience. I hel
 
 ### 🚀 What I'm Currently Working On
 
-I'm building a portfolio of hands-on projects to deepen my technical skills:
+I'm developing a portfolio of hands-on projects focused on:
 
 - **SQL:** Writing queries, joins, and analyses in PostgreSQL
 
