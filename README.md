@@ -27,7 +27,7 @@ I'm a data analyst with experience in hospitality and employee experience. I hel
 
 I'm developing a portfolio of hands-on projects focused on:
 
-- **SQL:** Writing queries, joins, and analyses in PostgreSQL
+- **SQL:** Querying, joining, and analyzing data in PostgreSQL
 
 - **Python:** Data cleaning, analysis, and automation scripts
 
