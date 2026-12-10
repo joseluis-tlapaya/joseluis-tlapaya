@@ -29,7 +29,7 @@ I'm developing a portfolio of hands-on projects focused on:
 
 - **SQL:** Querying, joining, and analyzing data in PostgreSQL
 
-- **Python:** Data cleaning, analysis, and automation scripts
+- **Python:** Data cleaning, analysis, and automation
 
 - **BI:** Data modeling, visualization, and dashboard design
 
