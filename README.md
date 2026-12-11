@@ -38,4 +38,4 @@ I'm developing a portfolio of hands-on projects focused on:
 
 ### 🎯 My Goal
 
-To grow in Data Analytics and Business Intelligence by combining my business and people-analytics experience with strong technical skills, helping organizations understand their people, customers, and operations through data.
+To keep growing in Data Analytics and Business Intelligence, bringing together my business and people-analytics background with technical skills to help organizations better understand their people, customers, and operations.
