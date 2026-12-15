@@ -3,7 +3,7 @@
 I turn business and employee data into dashboards, automated workflows, and insights that help teams make better decisions. My background is in hospitality and employee experience, where I worked with data from **14K+ employees across 6 countries**.
 
 
-### 💼 What I've Done
+### 📊 Highlights
 
 - **People Analytics:** Led employee engagement and experience analytics for 14K+ employees across six countries (Mexico, Jamaica, Dominican Republic, United States, Italy, and the Maldives)
 
