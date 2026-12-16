@@ -5,7 +5,7 @@ I turn business and employee data into dashboards, automated workflows, and insi
 
 ### 📊 Highlights
 
-- **People Analytics:** Led employee engagement and experience analytics for 14K+ employees across six countries (Mexico, Jamaica, Dominican Republic, United States, Italy, and the Maldives)
+- 🌎 **People Analytics at scale:** Engagement and employee experience analytics across Mexico, Jamaica, Dominican Republic, United States, Italy, and the Maldives
 
 - **Business Intelligence:** Designed dashboards and data models in Power BI, Excel, Power Query, and Qualtrics to support decision-making
 
