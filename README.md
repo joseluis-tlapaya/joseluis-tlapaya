@@ -7,7 +7,7 @@ I turn business and employee data into dashboards, automated workflows, and insi
 
 - 🌎 **People Analytics at scale:** Engagement and employee experience analytics across Mexico, Jamaica, Dominican Republic, United States, Italy, and the Maldives
 
-- **Business Intelligence:** Designed dashboards and data models in Power BI, Excel, Power Query, and Qualtrics to support decision-making
+- 📈 **Business Intelligence:** Dashboards and data models in Power BI, Excel, Power Query, and Qualtrics
 
 - **Automation:** Reduced manual work by automating data preparation and recurring processes with Power Query and Power Automate
 
