@@ -9,7 +9,7 @@ I turn business and employee data into dashboards, automated workflows, and insi
 
 - 📈 **Business Intelligence:** Dashboards and data models in Power BI, Excel, Power Query, and Qualtrics
 
-- **Automation:** Reduced manual work by automating data preparation and recurring processes with Power Query and Power Automate
+- ⚙️ **Automation:** Data preparation and recurring workflows automated with Power Query and Power Automate
 
 - **Python & NLP:** Processed and analyzed guest feedback with Python, Pandas, and spaCy to identify key themes
 
