@@ -11,7 +11,7 @@ I turn business and employee data into dashboards, automated workflows, and insi
 
 - ⚙️ **Automation:** Data preparation and recurring workflows automated with Power Query and Power Automate
 
-- **Python & NLP:** Processed and analyzed guest feedback with Python, Pandas, and spaCy to identify key themes
+- 💬 **NLP:** Guest feedback analysis with Python, Pandas, and spaCy
 
 
 ### 🛠️ Tech Stack
