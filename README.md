@@ -18,7 +18,7 @@ I turn business and employee data into dashboards, automated workflows, and insi
 
 - **Data Analysis & BI:** Power BI · Excel · Power Query · Qualtrics
 
-- **Programming & Databases:** Python · Pandas · spaCy · SQL · PostgreSQL
+- **Programming & Databases:** Python · Pandas · SQL · PostgreSQL
 
 - **Automation & Version Control:** Power Automate · Git · GitHub
 
