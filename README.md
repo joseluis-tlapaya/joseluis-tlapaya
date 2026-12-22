@@ -16,11 +16,11 @@ I turn business and employee data into dashboards, automated workflows, and insi
 
 ### 🛠️ Tech Stack
 
-- **Data Analysis & BI:** Power BI · Excel · Power Query · Qualtrics
-
-- **Programming & Databases:** Python · Pandas · SQL · PostgreSQL
-
-- **Automation & Version Control:** Power Automate · Git · GitHub
+| Area | Tools |
+|---|---|
+| Data Analysis & BI | Power BI · Excel · Power Query · Qualtrics |
+| Programming & Databases | Python · Pandas · spaCy · SQL · PostgreSQL |
+| Automation & Version Control | Power Automate · Git · GitHub |
 
 
 ### 🚀 What I'm Currently Working On
