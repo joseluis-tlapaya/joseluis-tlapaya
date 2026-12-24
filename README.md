@@ -23,17 +23,9 @@ I turn business and employee data into dashboards, automated workflows, and insi
 | Automation & Version Control | Power Automate · Git · GitHub |
 
 
-### 🚀 What I'm Currently Working On
+### 🌱 Currently Building
 
-I'm developing a portfolio of hands-on projects focused on:
-
-- **SQL:** Querying, joining, and analyzing data in PostgreSQL
-
-- **Python:** Data cleaning, analysis, and automation
-
-- **BI:** Data modeling, visualization, and dashboard design
-
-- **Git & GitHub:** Documenting projects and learning notes
+Hands-on portfolio projects in **SQL (PostgreSQL)**, **Python** for data cleaning and automation, and **BI** data modeling and dashboard design, all documented here on GitHub.
 
 
 ### 🎯 My Goal
