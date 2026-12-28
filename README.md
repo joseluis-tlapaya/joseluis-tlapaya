@@ -28,6 +28,6 @@ I turn business and employee data into dashboards, automated workflows, and insi
 Hands-on portfolio projects in **SQL (PostgreSQL)**, **Python** for data cleaning and automation, and **BI** data modeling and dashboard design, all documented here on GitHub.
 
 
-### 🎯 My Goal
+### 🎯 What I'm Looking For
 
-To keep growing in Data Analytics and Business Intelligence, bringing together my business and people-analytics background with technical skills to help organizations better understand their people, customers, and operations.
+Opportunities in **Data Analytics, People Analytics, and Business Intelligence**, where I can combine my business and employee-experience background with technical skills to help organizations understand their people, customers, and operations.
