@@ -1,4 +1,4 @@
-## Hi, I'm José Luis! 👋
+# 👋 Hey there, I'm José Luis
 
 I turn business and employee data into dashboards, automated workflows, and insights that help teams make better decisions. My background is in hospitality and employee experience, where I worked with data from **14K+ employees across 6 countries**.
 
