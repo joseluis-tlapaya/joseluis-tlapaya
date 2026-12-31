@@ -2,6 +2,8 @@
 
 I didn't start out in tech. My career began in tax law and business operations, then moved into hospitality, where I discovered what I enjoy most: **finding the story behind the data.**
 
+Since then, I've worked on employee experience and engagement analytics for **14K+ employees in six countries**: Mexico, Jamaica, the Dominican Republic, the United States, Italy, and the Maldives. Along the way, I learned that good analysis isn't about the tools. It's about asking the right questions and making the answers easy to act on.
+
 
 ### 📊 Highlights
 
